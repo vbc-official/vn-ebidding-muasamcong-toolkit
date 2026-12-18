@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f3d2e"/>
+      <stop offset="100%" stop-color="#196f54"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#d97706"/>
+    </linearGradient>
+  </defs>
+  <rect x="8" y="8" width="112" height="112" rx="24" fill="url(#bg)"/>
+  <rect x="28" y="24" width="56" height="72" rx="6" fill="#ffffff" opacity="0.96"/>
+  <rect x="38" y="38" width="36" height="6" rx="3" fill="#0f3d2e"/>
+  <rect x="38" y="52" width="28" height="5" rx="2.5" fill="#64748b"/>
+  <rect x="38" y="64" width="34" height="5" rx="2.5" fill="#64748b"/>
+  <rect x="38" y="76" width="22" height="5" rx="2.5" fill="#64748b"/>
+  <circle cx="86" cy="84" r="22" fill="url(#accent)" stroke="#ffffff" stroke-width="4"/>
+  <path d="M77 84 L83 90 L96 77" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

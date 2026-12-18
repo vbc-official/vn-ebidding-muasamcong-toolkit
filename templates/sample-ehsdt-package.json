@@ -1,0 +1,89 @@
+{
+  "package_info": {
+    "package_code": "IB2600001234-00",
+    "package_name": "Cung cấp và lắp đặt hệ thống máy chủ lưu trữ dữ liệu tập trung",
+    "procuring_entity": "Ban Quản lý Dự án Hạ tầng Số Mẫu",
+    "portal": "muasamcong.mpi.gov.vn",
+    "bid_type": "Đấu thầu rộng rãi qua mạng (1 giai đoạn 1 túi hồ sơ)",
+    "package_price_vnd": 5000000000,
+    "closing_datetime": "2026-12-30T09:00:00+07:00",
+    "contract_duration_months": 6
+  },
+  "bidder": {
+    "company_name": "CONG TY TNHH MAU VBC",
+    "tax_code": "0100000000",
+    "msc_registered": true,
+    "msc_active": true,
+    "is_joint_venture": false,
+    "digital_signature_valid": true
+  },
+  "requirements": {
+    "min_bid_validity_days": 90,
+    "min_bid_security_vnd": 75000000,
+    "min_bid_security_extra_days": 30,
+    "min_avg_annual_revenue_vnd": 7500000000,
+    "min_working_capital_vnd": 1500000000,
+    "min_similar_contracts_count": 2,
+    "min_similar_contract_value_vnd": 2500000000,
+    "min_key_personnel_count": 3,
+    "min_key_equipment_count": 2
+  },
+  "submission": {
+    "bid_price_vnd": 4750000000,
+    "discount_percent": 2.0,
+    "bid_validity_days": 90,
+    "bid_security_amount_vnd": 75000000,
+    "bid_security_validity_days": 120,
+    "annual_revenues_vnd": [
+      8200000000,
+      9100000000,
+      8800000000
+    ],
+    "working_capital_vnd": 2100000000,
+    "tax_obligation_fulfilled": true,
+    "similar_contracts": [
+      {
+        "contract_no": "HD-MAU-2024-01",
+        "title": "Cung cấp hệ thống máy chủ cho Trung tâm Dữ liệu A",
+        "value_vnd": 3100000000,
+        "completion_percent": 100
+      },
+      {
+        "contract_no": "HD-MAU-2025-02",
+        "title": "Triển khai hạ tầng lưu trữ SAN cho Đơn vị B",
+        "value_vnd": 2750000000,
+        "completion_percent": 100
+      }
+    ],
+    "key_personnel_count": 4,
+    "key_equipment_count": 3,
+    "unit_price_items": [
+      {
+        "item_code": "TB-01",
+        "name": "Máy chủ Rack 2U cấu hình cao",
+        "estimated_unit_price_vnd": 250000000,
+        "bid_unit_price_vnd": 235000000,
+        "quantity": 10
+      },
+      {
+        "item_code": "TB-02",
+        "name": "Thiết bị lưu trữ SAN 100TB",
+        "estimated_unit_price_vnd": 1500000000,
+        "bid_unit_price_vnd": 1450000000,
+        "quantity": 1
+      },
+      {
+        "item_code": "DV-01",
+        "name": "Dịch vụ lắp đặt, cấu hình và chuyển giao",
+        "estimated_unit_price_vnd": 1000000000,
+        "bid_unit_price_vnd": 950000000,
+        "quantity": 1
+      }
+    ]
+  },
+  "nd30_document_control": {
+    "document_number": "01/BB-RS-E-HSDT",
+    "signed_by": "Đại diện hợp pháp CONG TY TNHH MAU VBC",
+    "archived_format": "PDF/A có chữ ký số"
+  }
+}

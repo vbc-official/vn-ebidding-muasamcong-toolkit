@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*$py.class
+node_modules/
+dist/
+build/
+.DS_Store
+Thumbs.db
+*.log
+.env
+.env.*
+out/
+tmp/

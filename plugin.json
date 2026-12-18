@@ -1,0 +1,23 @@
+{
+  "name": "vn-ebidding-muasamcong-toolkit",
+  "version": "1.0.0",
+  "displayName": "Bộ Công Cụ Thẩm Định E-HSDT Đấu Thầu Quốc Gia",
+  "description": "Bộ công cụ thẩm định E-HSDT (muasamcong.mpi.gov.vn), tính bảo lãnh dự thầu, năng lực tài chính và hợp đồng tương tự theo Luật Đấu thầu 22/2023/QH15 & NĐ 24/2024/NĐ-CP.",
+  "author": {
+    "name": "VBC",
+    "url": "https://github.com/vbc-official"
+  },
+  "license": "MIT",
+  "keywords": [
+    "dau-thau",
+    "e-hsdt",
+    "muasamcong",
+    "luat-dau-thau-22-2023",
+    "nd-24-2024",
+    "bao-lanh-du-thau",
+    "vietnam"
+  ],
+  "skills": [
+    "skills/vn-ebidding-muasamcong-toolkit"
+  ]
+}
